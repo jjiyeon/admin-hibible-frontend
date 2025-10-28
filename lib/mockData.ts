@@ -1,0 +1,182 @@
+import { Episode, EpisodeContent } from "@/types";
+
+// Mock Episode 데이터
+export const mockEpisodes: Episode[] = [
+  {
+    id: "1",
+    episodeNumber: 100,
+    scripture: "창세기 1:1",
+    date: "2024-01-01",
+    createdAt: "2024-01-01T00:00:00Z",
+    updatedAt: "2024-01-01T00:00:00Z",
+  },
+  {
+    id: "2",
+    episodeNumber: 101,
+    scripture: "창세기 1:2",
+    date: "2024-01-08",
+    createdAt: "2024-01-08T00:00:00Z",
+    updatedAt: "2024-01-08T00:00:00Z",
+  },
+  {
+    id: "3",
+    episodeNumber: 102,
+    scripture: "창세기 1:3",
+    date: "2024-01-15",
+    createdAt: "2024-01-15T00:00:00Z",
+    updatedAt: "2024-01-15T00:00:00Z",
+  },
+  {
+    id: "4",
+    episodeNumber: 103,
+    scripture: "창세기 1:4",
+    date: "2024-01-22",
+    createdAt: "2024-01-22T00:00:00Z",
+    updatedAt: "2024-01-22T00:00:00Z",
+  },
+  {
+    id: "5",
+    episodeNumber: 104,
+    scripture: "창세기 1:5",
+    date: "2024-01-29",
+    createdAt: "2024-01-29T00:00:00Z",
+    updatedAt: "2024-01-29T00:00:00Z",
+  },
+  {
+    id: "6",
+    episodeNumber: 105,
+    scripture: "창세기 1:6",
+    date: "2024-02-05",
+    createdAt: "2024-02-05T00:00:00Z",
+    updatedAt: "2024-02-05T00:00:00Z",
+  },
+  {
+    id: "7",
+    episodeNumber: 106,
+    scripture: "창세기 1:7",
+    date: "2024-02-12",
+    createdAt: "2024-02-12T00:00:00Z",
+    updatedAt: "2024-02-12T00:00:00Z",
+  },
+  {
+    id: "8",
+    episodeNumber: 107,
+    scripture: "창세기 1:8",
+    date: "2024-02-19",
+    createdAt: "2024-02-19T00:00:00Z",
+    updatedAt: "2024-02-19T00:00:00Z",
+  },
+  {
+    id: "9",
+    episodeNumber: 108,
+    scripture: "창세기 1:9",
+    date: "2024-02-26",
+    createdAt: "2024-02-26T00:00:00Z",
+    updatedAt: "2024-02-26T00:00:00Z",
+  },
+  {
+    id: "10",
+    episodeNumber: 109,
+    scripture: "창세기 1:10",
+    date: "2024-03-05",
+    createdAt: "2024-03-05T00:00:00Z",
+    updatedAt: "2024-03-05T00:00:00Z",
+  },
+  {
+    id: "11",
+    episodeNumber: 110,
+    scripture: "창세기 1:11",
+    date: "2024-03-12",
+    createdAt: "2024-03-12T00:00:00Z",
+    updatedAt: "2024-03-12T00:00:00Z",
+  },
+  {
+    id: "12",
+    episodeNumber: 111,
+    scripture: "창세기 1:12",
+    date: "2024-03-19",
+    createdAt: "2024-03-19T00:00:00Z",
+    updatedAt: "2024-03-19T00:00:00Z",
+  },
+  {
+    id: "13",
+    episodeNumber: 112,
+    scripture: "창세기 1:13",
+    date: "2024-03-26",
+    createdAt: "2024-03-26T00:00:00Z",
+    updatedAt: "2024-03-26T00:00:00Z",
+  },
+  {
+    id: "14",
+    episodeNumber: 113,
+    scripture: "창세기 1:14",
+    date: "2024-04-02",
+    createdAt: "2024-04-02T00:00:00Z",
+    updatedAt: "2024-04-02T00:00:00Z",
+  },
+  {
+    id: "15",
+    episodeNumber: 114,
+    scripture: "창세기 1:15",
+    date: "2024-04-09",
+    createdAt: "2024-04-09T00:00:00Z",
+    updatedAt: "2024-04-09T00:00:00Z",
+  },
+];
+
+// Mock EpisodeContent 데이터
+export const mockEpisodeContents: EpisodeContent[] = [
+  // Episode 1 (100)의 한국어 콘텐츠
+  {
+    id: "c1",
+    episodeId: "1",
+    languageCode: "ko",
+    youtubeUrl: "https://www.youtube.com/watch?v=example1",
+    title: "창세기 첫 번째 이야기",
+    monthlyTopicTitle: "하나님의 창조",
+    monthlyTopicBody:
+      "이번 달은 하나님의 창조를 배워봅시다. 세상의 모든 것은 하나님께서 만드셨어요.",
+    weekTopics: [
+      "1주차: 빛의 창조",
+      "2주차: 하늘의 창조",
+      "3주차: 땅의 창조",
+      "4주차: 사람의 창조",
+      "5주차: 안식일",
+    ],
+  },
+  // Episode 1 (100)의 영어 콘텐츠
+  {
+    id: "c2",
+    episodeId: "1",
+    languageCode: "en",
+    youtubeUrl: "https://www.youtube.com/watch?v=example1-en",
+    title: "Genesis First Story",
+    monthlyTopicTitle: "God's Creation",
+    monthlyTopicBody:
+      "This month we learn about God's Creation. God created everything in the world.",
+    weekTopics: [
+      "Week 1: Creation of Light",
+      "Week 2: Creation of Heaven",
+      "Week 3: Creation of Earth",
+      "Week 4: Creation of Man",
+      "Week 5: Sabbath",
+    ],
+  },
+  // Episode 2 (101)의 한국어 콘텐츠
+  {
+    id: "c3",
+    episodeId: "2",
+    languageCode: "ko",
+    youtubeUrl: "https://www.youtube.com/watch?v=example2",
+    title: "창세기 두 번째 이야기",
+    monthlyTopicTitle: "성경 이해하기",
+    monthlyTopicBody: "성경을 읽고 이해하는 방법을 배워봅시다.",
+    weekTopics: [
+      "1주차: 성경이란 무엇인가",
+      "2주차: 성경 읽는 방법",
+      "3주차: 성경 묵상",
+      "4주차: 성경 적용",
+      "5주차: 성경 나눔",
+    ],
+  },
+];
