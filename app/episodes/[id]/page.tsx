@@ -119,7 +119,8 @@ export default function EpisodeDetailPage() {
         weekTopics: ["", "", "", "", ""],
       });
     }
-  }, [selectedLanguage, contents, form]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selectedLanguage]);
 
   if (episodeLoading) {
     return (
